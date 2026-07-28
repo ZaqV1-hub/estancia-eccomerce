@@ -1,0 +1,63 @@
+#popup_container {
+	font-family: Arial, sans-serif;
+	font-size: 12px;
+	min-width: 300px; /* Dialog will be no smaller than this */
+	max-width: 600px; /* Dialog will wrap after this width */
+	background: #FFF;
+	border: solid 2px #999;
+	color: #000;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+	box-shadow:0 0 20px #999;
+	-moz-box-shadow:0 0 20px #999;
+	-webkit-box-shadow:0 0 20px #999;
+	-o-box-shadow:0 0 20px #999;
+}
+
+#popup_title {
+	font-size: 14px;
+	font-weight: bold;
+	text-align: center;
+	line-height: 1.75em;
+	color: #666;
+	/*background: #CCC url(../img/title.gif) top repeat-x;*/
+	border: solid 1px #FFF;
+	border-bottom: solid 1px #999;
+	cursor: default;
+	padding: 0em;
+	margin: 0em;
+}
+
+#popup_content {
+	padding: 1em 1.75em;
+	margin: 0em;
+}
+
+#popup_content.alert {
+}
+
+#popup_content.confirm {
+}
+
+#popup_content.prompt {
+}
+
+#popup_message {
+	padding-left: 48px;
+}
+
+#popup_panel {
+	text-align: center;
+	margin: 1em 0em 0em 1em;
+}
+
+#popup_panel input {
+	width:125px; height:30px; display:inline; margin-right:15px; line-height:40px; padding:0 15px; font-family: 'Abel', sans-serif; font-size:16px; color:#FFF; text-transform:uppercase; background:#666; border-radius:5px; -moz-border-radius:5px; -webkit-border-radius:5px; -o-border-radius:5px; -ms-border-radius:5px; 
+}
+
+#popup_panel input:hover{ background:#444; }
+
+#popup_prompt {
+	margin: .5em 0em;
+}

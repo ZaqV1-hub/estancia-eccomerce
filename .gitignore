@@ -1,0 +1,15 @@
+*.log
+*.tmp
+*.cache
+*.bak
+
+testing.env
+production.env
+
+pagseguro_*.txt
+
+upload/
+img/temp_qrcodes/
+
+.DS_Store
+Thumbs.db
